@@ -139,6 +139,9 @@ function M.check()
     end
     if allowed then
         health.ok(("buffer %s gets guides"):format(name))
+    elseif vim.bo[buf].buftype ~= "" or vim.bo[buf].filetype == "" then
+        -- A scratch, special or unnamed buffer is not expected to get one, so that is no warning.
+        health.info(("buffer %s gets NO guides: %s"):format(name, reason))
     else
         health.warn(("buffer %s gets NO guides: %s"):format(name, reason))
     end
