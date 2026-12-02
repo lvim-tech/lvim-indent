@@ -46,6 +46,8 @@ vim.pack.add({
 require("lvim-indent").setup({})
 ```
 
+lvim-pack installs the required plugins by itself (from `lua/lvim-indent/pack.lua`); with any other manager list them as above.
+
 ## Setup
 
 Call `setup()` optionally with a config table. The full default config:

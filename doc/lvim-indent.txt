@@ -29,6 +29,9 @@ per-buffer indent cache keyed by |changedtick|. Guides are placed at DISPLAY
 columns, so tab indentation, 'vartabstop' and mixed tab+space files render
 on the true screen cells. A guide never overwrites a real character.
 
+Requires Neovim >= 0.12 and lvim-utils. lvim-ts is optional (the treesitter
+scope engine resolves the buffer's language through it).
+
 All colours derive from the lvim-utils palette and rebuild on |ColorScheme|
 / palette sync.
 
