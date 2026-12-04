@@ -25,7 +25,7 @@ chunk bracket showing the block's shape, or both.
 
 Everything is painted by ONE decoration provider with ephemeral extmarks:
 only the lines actually on screen are ever computed, at redraw time, with a
-per-buffer indent cache keyed by |changedtick|. Guides are placed at DISPLAY
+per-buffer indent cache keyed by |b:changedtick|. Guides are placed at DISPLAY
 columns, so tab indentation, 'vartabstop' and mixed tab+space files render
 on the true screen cells. A guide never overwrites a real character.
 
@@ -156,7 +156,7 @@ current buffer.
 
                                                 *:LvimIndent*
 :LvimIndent                     Toggle globally.
-:LvimIndent enable|disable|toggle
+:LvimIndent `enable|disable|toggle`
                                 Flip the global switch.
 :LvimIndent {action} buffer     The same, for the current buffer only.
 :LvimIndent refresh [buffer]    Drop the indent cache, re-resolve the
